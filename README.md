@@ -12,7 +12,6 @@
 
 &rarr; <strong>frameworks / libraries i used</strong><br>
 ![FastAPI Badge](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff&style=for-the-badge)
-![PyTorch Badge](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=fff&style=for-the-badge)
 ![Raylib Badge](https://img.shields.io/badge/Raylib-000?logo=raylib&logoColor=fff&style=for-the-badge)
 ![Godot Engine Badge](https://img.shields.io/badge/Godot%20Engine-478CBF?logo=godotengine&logoColor=fff&style=for-the-badge)
 
